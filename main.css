@@ -66,7 +66,6 @@ p { margin: 0 0 1rem; }
 .highlight-media img { height: 100%; object-fit: contain; }
 .pub-thumb img, .project-thumb img, .project-thumb video { height: auto; }
 .pub-entry, .project-card { display: grid; grid-template-columns: 18% minmax(0, 1fr); gap: 2%; align-items: center; margin-bottom: 1rem; }
-.project-thumb-swoop img { width: calc(100% * 96 / 410); margin-inline: auto; }
 .project-card:has(+ .project-divider) { margin-bottom: 0; }
 .project-divider { border: 0; border-top: 1px solid #e5e7eb; margin: .5lh 0; }
 .pub-info p, .project-info p, .exp-info p { margin: 0; }
